@@ -1,14 +1,25 @@
 import BalanceCards from "./BalanceCards";
-import AddTransaction from "./AddTransaction";
-import TransactionList from "./TransactionList";
+import ExpenseDonutChart from "./ExpenseDonutChart";
+import MonthlyChart from "./MonthlyChart";
 
 export default function Dashboard() {
   return (
-    <div className="dashboard">
-      <h1>Dashboard</h1>
+    <div>
+      <h1 className="page-title">
+        Dashboard
+      </h1>
+
       <BalanceCards />
-      <AddTransaction />
-      <TransactionList />
+
+      <div className="chart-grid">
+        <div className="chart-card">
+          <ExpenseDonutChart />
+        </div>
+
+        <div className="chart-card">
+          <MonthlyChart />
+        </div>
+      </div>
     </div>
   );
 }
